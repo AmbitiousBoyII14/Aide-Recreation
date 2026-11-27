@@ -5,7 +5,7 @@ gradle-tooling = "8.5-r4"
 junit-jupiter = "5.10.1"
 kotlin = "1.9.21"
 kotlin-coroutines = "1.7.3"
-tree-sitter = "4.0.1-internal.1+branch.dev.commit.e09c012.timestamp.20231125133123-SNAPSHOT"
+tree-sitter = "4.0.1"
 editor = "0.22.2"
 glide = "4.16.0"
 androidx-vectordrawable = "1.1.0"
@@ -22,7 +22,7 @@ maven-publish-plugin = "0.25.3"
 [libraries]
 
 # AndroidIDE
-androidide-javac = { module = "io.github.itsaky:nb-javac-android", version = "17.0.0.4-SNAPSHOT" }
+androidide-javac = { module = "io.github.itsaky:nb-javac-android", version = "17.0.0.3" }
 androidide-ts = { module = "com.itsaky.androidide.treesitter:android-tree-sitter", version.ref = "tree-sitter" }
 androidide-ts-java = { module = "com.itsaky.androidide.treesitter:tree-sitter-java", version.ref = "tree-sitter" }
 androidide-ts-json = { module = "com.itsaky.androidide.treesitter:tree-sitter-json", version.ref = "tree-sitter" }
